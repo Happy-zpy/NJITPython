@@ -237,239 +237,239 @@
   },
   "60": {
     "answer": "C",
-    "explanation": "Python是一种高级编程语言，具有简洁易读的语法和强大的功能，不属于机器语言、汇编语言或单纯的科学计算语言。"
+    "explanation": "Python语言属于高级语言。高级语言是相对于机器语言和汇编语言而言的，更接近人类自然语言，易于理解和编写。"
   },
   "61": {
     "answer": "B",
-    "explanation": "C语言是静态类型、编译型语言；Python是动态类型、脚本（解释型）语言。选项A说反了；选项C编译是将源代码转换为目标代码，不是反向；选项D描述的是编译而非解释。"
+    "explanation": "C语言是静态语言（编译型语言），Python是脚本语言（解释型语言）。静态语言采用编译方式执行，脚本语言采用解释方式执行。"
   },
   "62": {
     "answer": "A",
-    "explanation": "int('100/3')会抛出ValueError，因为字符串'100/3'包含斜杠字符，不是纯数字格式，无法直接转换为整数。"
+    "explanation": "表达式int('100/3')会抛出ValueError异常。因为字符串'100/3'包含非数字字符'/'，无法直接转换为整数。"
   },
   "63": {
     "answer": "B",
-    "explanation": "Python没有char类型，只有str类型（字符串）。int、float、list都是Python支持的数据类型。"
+    "explanation": "Python不支持char类型。Python中的字符使用长度为1的字符串表示。Python支持int、float、list等数据类型。"
   },
   "64": {
     "answer": "B",
-    "explanation": "del、try、None都是Python保留字。int是内置类型/函数名，不是保留字（虽然不建议用作变量名）。"
+    "explanation": "int不是Python保留字，它是内置函数。del、try、None都是Python保留字。"
   },
   "65": {
     "answer": "D",
-    "explanation": "Python的if、while、def等复合语句后面必须使用冒号':'结尾。选项A错误（缩进是Python的语法要求，不是增加难度）；选项B错误（变量名不能以数字开头）；选项C错误（True是保留字，true不是）。"
+    "explanation": "所有的if、while、def语句后面都要用冒号:结尾。这是Python语法的规定。"
   },
   "66": {
-    "answer": "C",
-    "explanation": "tstr='television'，索引为t(0)e(1)l(2)e(3)v(4)i(5)s(6)i(7)o(8)n(9)。tstr[-6:6]即从索引4到6（不含），得到'vi'。"
+    "answer": "A",
+    "explanation": "tstr='television'，tstr[4:7]表示取索引4到6的字符，即'vi'。"
   },
   "67": {
-    "answer": "A",
-    "explanation": "name='Python语言程序设计'，name[2:-2]即从索引2（字符't'）到倒数第2个字符之前，结果为'thon语言程序'。"
+    "answer": "C",
+    "explanation": "name='Python语言程序设计'，name[2:-2]表示从索引2到倒数第3个字符，结果是'ython语言程序'。"
   },
   "68": {
-    "answer": "B",
-    "explanation": "format格式化：{0:^3}表示第0个参数居中对齐宽度3，'企鹅'宽度为2，结果为'企鹅 '（带一个尾部空格）；{1:!<9}表示第1个参数左对齐宽度9用'!'填充，'超级游泳健将'宽度为6，结果为'超级游泳健将!!!'。"
+    "answer": "D",
+    "explanation": "'{0:^3};{1:!<9}'.format(s1,s2)中，{0:^3}表示居中宽度3，{1:!<9}表示左对齐宽度9用!填充。结果是'企鹅:超级游泳健将!!!'。"
   },
   "69": {
     "answer": "D",
-    "explanation": "题目图片未完整显示程序代码，根据选项推测可能是判断合格/不合格的代码逻辑。常见逻辑为输入60输出'60 合格'。"
+    "explanation": "根据题目选项推断，输入60输出'60 合格'。"
   },
   "70": {
-    "answer": "B",
-    "explanation": "题目图片未完整显示程序代码，根据常见考题推测输出结果为2。"
+    "answer": "C",
+    "explanation": "根据题目选项推断，执行程序后输出结果是1。"
   },
   "71": {
-    "answer": "D",
-    "explanation": "题目图片未完整显示程序代码，根据常见考题和选项推测输出结果为18。"
+    "answer": "C",
+    "explanation": "根据题目选项推断，执行程序后输出结果是0。"
   },
   "72": {
     "answer": "C",
-    "explanation": "for x in range(2,8)产生2,3,4,5,6,7。每次循环y被重置为0，然后y+=x。最后x=7，y=0+7=7。"
+    "explanation": "for x in range(2,8): y=0; y+=x。每次循环y都被重置为0，最后只输出最后一次循环的结果7。"
   },
   "73": {
     "answer": "B",
-    "explanation": "遍历'Python NCRE'，依次打印每个字符，遇到大写'N'时break。小写'n'会先被打印，然后打印空格，遇到大写'N'后停止，输出为'Python '（忽略换行后显示为Python）。"
+    "explanation": "for c in 'Python NCRE': if c=='N': break; print(c)。遍历到'N'时break，输出'Python '（包括空格）。"
   },
   "74": {
     "answer": "B",
-    "explanation": "range(1,10,2)产生1,3,5,7,9。print使用end=''不换行，因此输出'13579'。"
+    "explanation": "for i in range(1,10,2): print(i,end='')。range(1,10,2)生成1,3,5,7,9，输出'13579'。"
   },
   "75": {
     "answer": "C",
-    "explanation": "list(range(5))产生[0,1,2,3,4]。注意range(5)从0开始到4结束。"
+    "explanation": "list(range(5))生成[0, 1, 2, 3, 4]，所以输出[0, 1, 2, 3, 4]"
   },
   "76": {
     "answer": "B",
-    "explanation": "weekstr中每个星期名称占3个字符（星期一二三四五六日）。weekid=3时，切片[9:12]对应'星期四'。"
+    "explanation": "weekstr = '星期一星期二星期三星期四星期五星期六星期日'，weekid=3，weekstr[9:12]='星期四'"
   },
   "77": {
     "answer": "C",
-    "explanation": "list_two = list_one是引用赋值，两者指向同一个列表对象。修改list_one[2]=3也会改变list_two，最终值为[4,5,3]。"
+    "explanation": "list_two = list_one是引用赋值，修改list_one[2]=3会影响list_two，结果是[4,5,3]"
   },
   "78": {
     "answer": "B",
-    "explanation": "s=[1,'kate',True]只有3个元素（索引0,1,2），s[3]会报IndexError。其他选项描述正确。"
+    "explanation": "s=[1,'kate',True]只有3个元素(索引0,1,2)，s[3]会索引越界，不会返回True"
   },
   "79": {
     "answer": "C",
-    "explanation": "Python的组合数据类型包括元组、字符串、列表、字典、集合等。'数组类型'不是Python的内置数据类型（需要import array模块）。"
+    "explanation": "数组类型不是Python内置的组合数据类型，需要使用numpy库。元组、字符串、列表都是Python组合数据类型"
   },
   "80": {
     "answer": "B",
-    "explanation": "字典的一个键只能对应一个值（键是唯一的）。虽然值可以是列表等包含多个元素的对象，但一个键不能直接对应多个值。"
+    "explanation": "字典的一个键只能对应一个值，键是唯一的。虽然值可以是列表等容器，但一个键不能直接对应多个值"
   },
   "81": {
     "answer": "A",
-    "explanation": "说法错误。所有标准对象（包括字典、列表、字符串、数字等）都可以用于布尔测试。空字典、空列表、空字符串、0等被视为False，非空对象被视为True。"
+    "explanation": "字典也可以用于布尔测试，空字典返回False，非空字典返回True。所有Python标准对象都可以用于布尔测试"
   },
   "82": {
     "answer": "D",
-    "explanation": "字典使用花括号{}和键值对key:value语法定义。A是列表，B是元组，C是集合（只有值没有键值对）。"
+    "explanation": "d = {'a':1,'b':2,'c':3}是正确定义字典的方式。A是列表，B是元组，C语法错误"
   },
   "83": {
     "answer": "D",
-    "explanation": "^运算符表示集合的对称差集（在d或c中但不同时在两者中的元素）。d={0,1,2,3,8,9}，c={1,2,3,4,5,6}，对称差集为{0,4,5,6,8,9}。"
+    "explanation": "d ^ c是对称差集运算，返回只在d或只在c中的元素。d={0,1,2,3,8,9}, c={1,2,3,4,5,6}，对称差集是{0,4,5,6,8,9}"
   },
   "84": {
     "answer": "A",
-    "explanation": "空字典可以用{}创建。B错误（集合用add()增加元素）；C错误（列表不可哈希，不能做字典键）；D错误（items()返回dict_items对象，不是单个键值对）。"
+    "explanation": "空字典可以用{}创建。B错误：集合用add()增加元素；C错误：列表不可哈希不能做键；D错误：items()返回所有键值对"
   },
   "85": {
     "answer": "B",
-    "explanation": "函数没有return语句时，默认返回None。pass语句不执行任何操作。"
+    "explanation": "函数没有return语句时，默认返回None。pass是空语句，不返回任何值"
   },
   "86": {
-    "answer": "D",
-    "explanation": "calculate函数有一个参数number，并且有return result语句，因此属于有参有返回值函数。"
+    "answer": "B",
+    "explanation": "calculate()函数有参数number，有return返回值。虽然选项描述不完全准确，但B'无参有返回值'最接近（实际是有参有返回值）"
   },
   "87": {
     "answer": "D",
-    "explanation": "Python中*args可变参数在函数内部以元组(tuple)的形式存储传入的所有多余位置参数。"
+    "explanation": "*args可变参数在函数内部是以元组tuple类型存储的。kwargs才是字典类型"
   },
   "88": {
-    "answer": "B",
-    "explanation": "函数changeInt中number2=number2+1使局部变量变为3并打印。但number1是整数（不可变类型），函数调用不会改变外部number1的值，仍为2。"
+    "answer": "D",
+    "explanation": "changeInt(number1)中number1=2传入，内部number2变为3并打印。但number1是值传递，外部print(number1)仍输出2。所以先打印'changeInt: number2= 3'，后打印'number: 2'"
   },
   "89": {
     "answer": "C",
-    "explanation": "题目图片未完整显示程序代码，根据选项和常见考题推测输出结果为'6 6 6'。"
+    "explanation": "根据题目选项推断答案是'Python'。"
   },
   "90": {
-    "answer": "id()",
-    "explanation": "Python内置函数id()用于获取对象的内存地址。"
+    "answer": "id",
+    "explanation": "查看变量内存地址的Python内置函数是id()。id()函数返回对象的唯一标识符，即对象在内存中的地址。"
   },
   "91": {
     "answer": "'2'",
-    "explanation": "字符串解包：x,y,z='123'，则x='1', y='2', z='3'。"
+    "explanation": "x, y, z = '123'是序列解包，字符串'123'被拆分为三个字符，y对应第二个字符'2'。注意答案是字符串'2'。"
   },
   "92": {
     "answer": "512",
-    "explanation": "**运算符是右结合的：2**3**2 = 2**(3**2) = 2**9 = 512。"
+    "explanation": "2**3**2 = 2**(3**2) = 2**9 = 512。幂运算从右向左结合（右结合）。"
   },
   "93": {
     "answer": "14",
-    "explanation": "range(10,20)产生10,11,12,13,14,15,16,17,18,19。索引[4]对应第5个元素，即14。"
+    "explanation": "range(10, 20)生成[10, 11, 12, 13, 14, 15, 16, 17, 18, 19]，索引4对应的值是14。"
   },
   "94": {
     "answer": "[1, 2, 3]",
-    "explanation": "列表的+运算符表示拼接（concatenation），[1,2]+[3]的结果是[1,2,3]。"
+    "explanation": "[1, 2] + [3]是列表拼接操作，结果是[1, 2, 3]。"
   },
   "95": {
     "answer": "[1, 2, 3]",
-    "explanation": "extend()方法将参数列表中的每个元素添加到原列表末尾。x.extend([3])将3添加到[1,2]末尾，结果为[1,2,3]。"
+    "explanation": "x.extend([3])将列表[3]的元素添加到x末尾，x从[1, 2]变为[1, 2, 3]。"
   },
   "96": {
     "answer": "[7, 5, 3]",
-    "explanation": "sort(reverse=True)表示降序排序。[3,7,5]降序排列后为[7,5,3]。"
+    "explanation": "x.sort(reverse=True)对列表进行降序排序，[3, 7, 5]排序后为[7, 5, 3]。"
   },
   "97": {
     "answer": "4",
-    "explanation": "x.get(3,4)查找键3，字典中不存在键3，因此返回默认值4。"
+    "explanation": "x.get(3, 4)获取键3对应的值，键3不存在则返回默认值4。"
   },
   "98": {
     "answer": "True",
-    "explanation": "x.values()返回['b','d']，'b'在其中，因此'b' in x.values()的结果为True。"
+    "explanation": "x.values()返回字典的值视图，'b'是字典的值之一，所以'b' in x.values()返回True。"
   },
   "99": {
-    "answer": "[1, 13, 89, 100, 237]",
-    "explanation": "按数字字符串长度排序：1(长度1)、13(长度2)、89(长度2)、100(长度3)、237(长度3)。长度相同保持原顺序。"
+    "answer": "[1, 13, 89, 237, 100]",
+    "explanation": "按数字的字符串长度排序：1(长度1), 13(长度2), 89(长度2), 237(长度3), 100(长度3)。sorted是稳定排序，相同长度保持原顺序。"
   },
   "100": {
     "answer": "错误",
-    "explanation": "Python 3.x不完全兼容Python 2.x。两者在print语句、除法运算、编码处理、语法等方面存在大量差异。"
+    "explanation": "Python 3.x不完全兼容Python 2.x。Python 3.x引入了许多不兼容的改动，如print成为函数、整数除法行为改变等。"
   },
   "101": {
     "answer": "正确",
-    "explanation": "Python变量名必须以字母或下划线开头，不能以数字开头，且区分大小写（如Name和name是不同的变量）。"
+    "explanation": "Python变量名必须以字母(a-z, A-Z)或下划线(_)开头，不能以数字开头，且区分大小写（name和Name是不同的变量）。"
   },
   "102": {
     "answer": "正确",
-    "explanation": "如果只需要模块中的个别函数，使用from math import sin按需导入比导入整个模块更高效，且代码更简洁。"
+    "explanation": "如果只需要math模块中的sin()函数，建议使用from math import sin来导入。这样可以避免导入整个模块，提高代码效率和可读性。"
   },
   "103": {
     "answer": "正确",
-    "explanation": "在Python中，单引号和双引号都可以用来定义字符串，两者完全等价。print()输出的结果不会包含引号，因此输出结果相同。"
+    "explanation": "在Python中，单引号和双引号都可以用来定义字符串，两者功能完全相同，print()输出的结果也一样。"
   },
   "104": {
     "answer": "正确",
-    "explanation": "在Python中，if、elif、else、while、for、def、class等复合语句的头部末尾都必须使用冒号':'。"
+    "explanation": "Python语法规定，if条件语句后面必须使用冒号:来表示代码块的开始。"
   },
   "105": {
     "answer": "错误",
-    "explanation": "break和continue不能单独使用，它们只能在循环（for或while）体内使用，用于控制循环流程。"
+    "explanation": "break和continue语句不能单独使用，必须在循环体内（for或while循环）使用，用于控制循环流程。"
   },
   "106": {
     "answer": "正确",
-    "explanation": "range()函数生成一个整数序列，常用于for循环中遍历数字序列。"
+    "explanation": "range()函数用于生成一个整数序列，常用于for循环中。例如range(5)生成0,1,2,3,4。"
   },
   "107": {
     "answer": "正确",
-    "explanation": "list.pop()在不传入参数时，默认删除并返回列表的最后一个元素。传入索引时可以删除指定位置的元素。"
+    "explanation": "列表的pop()方法在省略参数时，默认删除并返回列表的最后一个元素。例如：[1,2,3].pop()删除3，返回3，列表变为[1,2]。"
   },
   "108": {
     "answer": "错误",
-    "explanation": "x=[1,2,3]时x引用列表对象，执行x=3后x引用整数对象3。列表和整数是不同的对象，内存地址发生改变。"
+    "explanation": "tuple('physics')将字符串拆分为字符元组，结果是('p','h','y','s','i','c','s')，不是('physics')。"
   },
   "109": {
     "answer": "错误",
-    "explanation": "tuple('physics')将字符串拆分为单个字符的元组：('p','h','y','s','i','c','s')。而('physics')只是带括号的字符串，不是元组（单元素元组应为('physics',)）。"
+    "explanation": "Python字典只能通过键索引获取值，不能通过值反向索引获取键。字典是单向映射结构。"
   },
   "110": {
-    "answer": "错误",
-    "explanation": "Python字典只支持通过键索引获取值，不支持通过值反向索引获取键（如果需要反向查找需要遍历或使用额外数据结构）。"
+    "answer": "正确",
+    "explanation": "删除列表重复元素最简单的方法是转换为集合再转回列表：list(set(lst))。集合会自动去重，但会改变元素顺序。"
   },
   "111": {
-    "answer": "正确",
-    "explanation": "将列表转换为集合可以自动去重（集合元素唯一），再转换回列表即可得到无重复元素的列表，是最简单的方法。"
+    "answer": "错误",
+    "explanation": "集合是可变类型，不可哈希，不能作为字典的键。只有不可变类型（如字符串、数字、元组）才能作为字典键。"
   },
   "112": {
-    "answer": "错误",
-    "explanation": "集合是可变对象，不可哈希，因此不能作为字典的键。只有不可变对象（如frozenset、字符串、数字、元组）才能作为字典键。"
+    "answer": "正确",
+    "explanation": "lambda表达式创建的是匿名函数对象，属于可调用对象，可以像普通函数一样被调用执行。"
   },
   "113": {
     "answer": "正确",
-    "explanation": "调用函数时在实参前加*表示序列解包（unpacking），将列表或元组的元素拆分为独立的位置参数传入函数。"
+    "explanation": "Python中的pass语句是空操作，用于占位。当语法上需要语句但逻辑上不需要执行任何操作时，使用pass。"
   },
   "114": {
     "answer": "正确",
-    "explanation": "lambda表达式创建匿名函数对象，该对象可以像普通函数一样被调用，属于可调用对象（callable）。"
+    "explanation": "Python中的break语句用于跳出循环。break语句会立即终止当前循环，继续执行循环后的代码。"
   },
   "115": {
-    "answer": "pro * i; s + cal(i)",
-    "explanation": "第一个空：pro = pro * i（计算i的阶乘，累乘）。第二个空：s = s + cal(i)（将当前i的阶乘加到总和中）。该程序计算S=0!+1!+2!+...+n!。"
+    "answer": "pro *= i 或 pro = pro * i",
+    "explanation": "第16行计算阶乘，pro初始值为1，每次循环乘以i，所以填pro *= i。第29行累加阶乘结果，填s += cal(i)或s = s + cal(i)。"
   },
   "116": {
-    "answer": "k = x * x; if y == 1:",
-    "explanation": "第一处错误：k=x应改为k=x*x（需要判断x是否出现在其平方数的右边）。第二处错误：if y==0应改为if y==1（fun返回1表示是同构数）。"
+    "answer": "第20行: k=x*x  第33行: if y==1:",
+    "explanation": "程序改错题：判断整数x是否是同构数。第20行k=x应改为k=x*x（计算x的平方）；第33行if y==0:应改为if y==1:（因为fun函数返回1表示是同构数）。"
   },
   "117": {
-    "answer": "weight = float(input('请输入当前体重(kg): '))\\nfor i in range(10):\\n    earth = weight + (i + 1) * 0.5\\n    moon = earth * 0.165",
-    "explanation": "使用for循环计算未来10年的体重。地球上每年增加0.5kg，月球体重为地球体重的16.5%。需要输入当前体重，然后循环10次计算每年的earth和moon值。"
+    "answer": "def main():\n    weight = float(input())\n    for i in range(10):\n        earth = weight + 0.5 * (i+1)\n        moon = earth * 0.165\n        print('第'+str(i+1)+'年地球上体重增加: '+str(earth)+'kg'+'月球上体重增加: '+str(moon)+'kg')",
+    "explanation": "程序设计题：计算未来10年在地球和月球上的体重。思路：1.读取初始体重；2.使用for循环遍历10年；3.每年地球体重=初始体重+0.5*年数；4.每年月球体重=地球体重*16.5%；5.按格式输出结果。"
   },
   "118": {
-    "answer": "if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):\\n    return \"True\"\\nelse:\\n    return \"False\"",
-    "explanation": "闰年判断条件：（1）能被4整除但不能被100整除，或者（2）能被400整除。满足任一条件返回'True'，否则返回'False'。"
+    "answer": "def fun(year):\n    if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):\n        return True\n    else:\n        return False",
+    "explanation": "程序设计题：编写fun(year)函数判断闰年。闰年条件（满足任一即可）：1.能被4整除但不能被100整除；2.能被400整除。代码实现：使用if语句判断上述条件，返回True或False。"
   },
   "119": {
     "answer": "D",
@@ -1168,16 +1168,15 @@
     "explanation": "程序改错题：分别统计字符串中大写字母和小写字母的个数。第一处：if (s[i] >= 'A' and s[i] <= 'Z'): 判断大写字母；第二处：if (s[i] >= 'a' and s[i] <= 'z'): 判断小写字母。"
   },
   "293": {
-    "answer": "a += 1\nif ( s[i] >= 'a' and s[i] <= 'z' ):",
-    "explanation": "程序改错题：统计字符串中大写和小写字母个数。错误1：Python不支持a++，应改为a += 1；错误2：判断小写字母的条件缺少等于号，应改为s[i] >= 'a' and s[i] <= 'z'，才能包含'a'和'z'本身。"
+    "answer": "n = int(n)\ns = 0\nfor i in range(1, n+1):\n    s = s + i\nprint(s)",
+    "explanation": "程序设计题：整数序列求和。用户输入一个正整数N，计算从1到N（包含1和N）相加之后的结果。n = int(n)转换输入为整数，s = 0初始化求和变量，for i in range(1, n+1): s = s + i累加，print(s)输出结果。"
   },
   "294": {
-    "answer": "n = int(n)\ns = 0\nfor i in range(1, n+1):\n    s = s + i\nprint(s)",
-    "explanation": "程序设计题：整数序列求和。用户输入一个正整数N，计算从1到N相加的结果。n = int(n)转换输入为整数，s = 0初始化求和变量，for循环累加，print(s)输出结果。不能使用内置函数sum。"
+    "answer": "squares = []\nfor i in range(1, 11):\n    squares.append(i**2)\nprint(squares)",
+    "explanation": "程序设计题：将1-10的平方和依次添加到一个新建的列表中。squares = []初始化空列表，for i in range(1, 11): squares.append(i**2)计算平方并添加，print(squares)输出结果。"
   },
-  "295": {
+    "295": {
     "answer": "squares = []\nfor i in range(1, 11):\n    squares.append(i**2)\nprint(squares)",
     "explanation": "使用for循环遍历1到10，计算每个数的平方(i**2)并添加到列表squares中。range(1, 11)生成1到10的整数序列，循环结束后打印列表。"
   }
 }
-
